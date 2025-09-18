@@ -1,0 +1,5 @@
+Segmentation Quality Evaluation
+========================================
+
+Silhouette Score: 0.132
+Davies-Bouldin Score: 3.117

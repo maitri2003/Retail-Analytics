@@ -1,0 +1,12 @@
+# Ignore raw datasets
+data/raw/*
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore large model files (optional)
+*.pkl
+
+# Ignore system files
+.DS_Store
+Thumbs.db

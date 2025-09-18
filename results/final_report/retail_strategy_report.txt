@@ -1,0 +1,18 @@
+Final Retail Analytics Strategy Report
+==================================================
+
+1. Inventory Management
+- Cluster 0 (High Sales Stores): Premium stock, JIT replenishment
+- Cluster 1 (Low Sales Stores): Lean inventory, markdowns & bundles
+- Cluster 2 (Price-Sensitive): Affordable assortment, optimize markdowns
+
+2. Marketing
+- Personalized promotions by store cluster
+- Aggressive markdowns in low-sales areas
+- Cross-selling based on market basket insights
+
+3. Store Optimization
+- Use forecasts for stock planning
+- Align staffing with seasonal peaks
+- Adjust marketing spend based on economic indicators
+

@@ -1,0 +1,48 @@
+Personalization Strategies Report
+========================================
+
+Store 1 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 2 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 3 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 4 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 5 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 6 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 7 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 8 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 9 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 10 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 11 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 12 (Cluster 0): Premium inventory, personalized marketing, limited markdowns
+Store 13 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 14 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 15 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 16 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 17 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 18 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 19 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 20 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 21 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 22 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 23 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 24 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 25 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 26 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 27 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 28 (Cluster 0): Premium inventory, personalized marketing, limited markdowns
+Store 29 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 30 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 31 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 32 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 33 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 34 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 35 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 36 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 37 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 38 (Cluster 0): Premium inventory, personalized marketing, limited markdowns
+Store 39 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 40 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 41 (Cluster 1): Aggressive markdowns, bundle offers, improve assortment
+Store 42 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 43 (Cluster 3): Balanced strategy: test promotions + manage stock smartly
+Store 44 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain
+Store 45 (Cluster 2): Focus on affordability, targeted discounts, optimize supply chain

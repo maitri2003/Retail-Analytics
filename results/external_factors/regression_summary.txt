@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           Weekly_Sales   R-squared:                       0.002
+Model:                            OLS   Adj. R-squared:                  0.002
+Method:                 Least Squares   F-statistic:                     227.5
+Date:                Thu, 18 Sep 2025   Prob (F-statistic):          1.71e-147
+Time:                        15:11:46   Log-Likelihood:            -4.8264e+06
+No. Observations:              421570   AIC:                         9.653e+06
+Df Residuals:                  421566   BIC:                         9.653e+06
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const         1.598e+04     34.951    457.252      0.000    1.59e+04     1.6e+04
+CPI           -744.9909     37.266    -19.991      0.000    -818.031    -671.950
+Unemployment  -816.0262     36.781    -22.186      0.000    -888.117    -743.936
+Fuel_Price    -152.6920     35.571     -4.293      0.000    -222.409     -82.975
+==============================================================================
+Omnibus:                   310494.451   Durbin-Watson:                   0.110
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          8862914.877
+Skew:                           3.260   Prob(JB):                         0.00
+Kurtosis:                      24.495   Cond. No.                         1.44
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
